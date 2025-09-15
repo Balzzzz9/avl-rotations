@@ -1,0 +1,15 @@
+<div style="padding: 20px;">
+  <h2>AVL Tree</h2>
+  <div>
+    <input type="number" [(ngModel)]="key" placeholder="Enter a number" style="margin-right: 10px; padding: 5px;" />
+    <button (click)="insertKey()" style="padding: 5px 10px;">Insert</button>
+  </div>
+  <p>In-order traversal: {{ inOrder.join(', ') }}</p>
+  <p>Tree Details:</p>
+  <ul>
+    <li *ngFor="let node of treeDetails">
+      Key: {{ node.key }}, Height: {{ node.height }}, Balance Factor: {{ node.balance }},
+      Type: {{ node.isInternal ? 'Internal' : 'Leaf' }}
+    </li>
+  </ul>
+</div>
